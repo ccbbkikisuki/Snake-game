@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classic Snake</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for modern typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <div class="score-board">
+                <div class="score-card">
+                    <span class="label">SCORE</span>
+                    <span id="scoreVal" class="value">0</span>
+                </div>
+                <div class="score-card high-score">
+                    <span class="label">BEST</span>
+                    <span id="highScoreVal" class="value">0</span>
+                </div>
+            </div>
+            <div id="pauseIndicator" class="pause-indicator hidden">PAUSED</div>
+        </header>
+
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas" width="500" height="500"></canvas>
+            
+            <!-- UI Overlays -->
+            <div id="startScreen" class="overlay">
+                <div class="overlay-content">
+                    <h1>SNAKE</h1>
+                    <p class="blink">Press <span>ENTER</span> to Start</p>
+                    <div class="controls-hint">
+                        <p>WASD / Arrows to Move</p>
+                        <p>Space to Pause</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="gameOverScreen" class="overlay hidden">
+                <div class="overlay-content">
+                    <h1 class="game-over-title">GAME OVER</h1>
+                    <div class="final-score-display">
+                        <p>Score: <span id="finalScoreVal">0</span></p>
+                    </div>
+                    <p class="blink">Press <span>R</span> to Restart</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
